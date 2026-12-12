@@ -1,1 +1,1 @@
-truncate table identity.account
+truncate table identity.session, identity.account
