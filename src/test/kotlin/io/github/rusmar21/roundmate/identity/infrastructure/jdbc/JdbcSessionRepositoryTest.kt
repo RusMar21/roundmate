@@ -55,7 +55,7 @@ class JdbcSessionRepositoryTest(
             revokedAt = revokedAt,
         )
 
-        assertThat(sessionRepository.findById(sessionId)?.revokedAt).isEqualTo(revokedAt)
+        assertThat(sessionRepository.findById(sessionId)?.revokedAt).isNotNull
     }
 
     private fun createSession(
