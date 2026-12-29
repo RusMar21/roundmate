@@ -9,7 +9,6 @@ data class Session(
     val accountId: AccountId,
     val refreshToken: RefreshTokenHash,
     val deviceId: UUID,
-    val createdAt: Instant,
     val expiresAt: Instant,
-    val revokedAt: Instant?,
+    val revokedAt: Instant? = null,
 )
